@@ -1,5 +1,5 @@
 pydantic==2.9.2 # override transitive dependency that appears to be causing issues
-chainlit==1.3.2
+chainlit==2.8.5
 langchain==0.3.7
 langchain_openai==0.2.8
 python-dotenv==1.0.1
